@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project data stays in Drive, not GitHub
+data/
+*.parquet
+*.zip
+*.jsonl
+!app/data/*.parquet
